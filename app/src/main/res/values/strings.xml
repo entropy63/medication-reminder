@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Med Reminder</string>
+
+    <string name="tab_today">Today</string>
+    <string name="tab_medications">Medications</string>
+    <string name="tab_history">History</string>
+    <string name="add_medication">Add medication</string>
+
+    <string name="empty_today">No doses scheduled today.\nTap \"Add medication\" to get started.</string>
+    <string name="empty_meds">No medications yet.\nTap \"Add medication\" to add your first one.</string>
+    <string name="empty_history">Doses you mark as taken or skipped will appear here.</string>
+    <string name="today_summary">%1$d of %2$d doses taken today</string>
+    <string name="history_summary">Last 30 days: %1$d%% taken (%2$d of %3$d logged doses)</string>
+    <string name="history_detail">%1$s · %2$s</string>
+
+    <string name="status_upcoming">Upcoming</string>
+    <string name="status_overdue">Due now</string>
+    <string name="status_taken">Taken</string>
+    <string name="status_taken_at">Taken at %1$s</string>
+    <string name="status_skipped">Skipped</string>
+
+    <string name="action_taken">Taken</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_snooze">Snooze 10 min</string>
+    <string name="action_undo">Undo</string>
+
+    <string name="no_times">No reminder times</string>
+    <string name="paused_prefix">Paused · %1$s</string>
+
+    <string name="title_add">Add medication</string>
+    <string name="title_edit">Edit medication</string>
+    <string name="label_name">Medication name</string>
+    <string name="label_dose">Dose</string>
+    <string name="label_unit">Unit</string>
+    <string name="label_notes">Notes (optional), e.g. take with food</string>
+    <string name="label_times">Reminder times (every day)</string>
+    <string name="add_time">Add time</string>
+    <string name="pick_time">Reminder time</string>
+    <string name="label_active">Reminders on</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete_title">Delete %1$s?</string>
+    <string name="delete_message">Its reminders and history will be removed.</string>
+    <string name="error_name">Enter a name</string>
+    <string name="error_dose">Enter a dose, e.g. 500 or 1</string>
+    <string name="error_times">Add at least one reminder time</string>
+
+    <string name="channel_name">Dose reminders</string>
+    <string name="channel_description">Reminders to take your medication</string>
+    <string name="notif_title">Time to take %1$s</string>
+    <string name="notif_text">%1$s · scheduled for %2$s</string>
+
+    <string name="banner_notifications_off">Notifications are off, so reminders can\'t alert you.</string>
+    <string name="banner_exact_alarms_off">Allow \"Alarms &amp; reminders\" so reminders arrive on time.</string>
+    <string name="fix">Fix</string>
+
+    <string name="cd_dose_row">%1$s, %2$s, at %3$s, %4$s</string>
+    <string name="cd_mark_taken">Mark %1$s at %2$s as taken</string>
+    <string name="cd_mark_skipped">Mark %1$s at %2$s as skipped</string>
+    <string name="cd_undo">Undo %1$s at %2$s</string>
+    <string name="cd_med_row">%1$s, %2$s, %3$s. Double tap to edit.</string>
+    <string name="cd_remove_time">Remove %1$s</string>
+    <string name="cd_change_time">%1$s. Double tap to change.</string>
+</resources>

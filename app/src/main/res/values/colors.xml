@@ -1,0 +1,13 @@
+<resources>
+    <color name="brand">#00696D</color>
+    <color name="brand_container">#9CF1F4</color>
+    <color name="on_brand_container">#002021</color>
+    <!-- Status colors chosen for at least 4.5:1 contrast on the light surface. -->
+    <color name="status_taken">#1B6B2F</color>
+    <color name="status_skipped">#5F5F5F</color>
+    <color name="status_overdue">#B3261E</color>
+    <color name="status_upcoming">#00696D</color>
+    <color name="banner_bg">#FFDAD6</color>
+    <color name="banner_fg">#410002</color>
+    <color name="ic_launcher_background">#00696D</color>
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <color name="brand">#80D4D8</color>
+    <color name="brand_container">#004F52</color>
+    <color name="on_brand_container">#9CF1F4</color>
+    <color name="status_taken">#8BD89A</color>
+    <color name="status_skipped">#C4C7C5</color>
+    <color name="status_overdue">#FFB4AB</color>
+    <color name="status_upcoming">#80D4D8</color>
+    <color name="banner_bg">#93000A</color>
+    <color name="banner_fg">#FFDAD6</color>
+</resources>
